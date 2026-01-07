@@ -1,0 +1,33 @@
+<%- include("partials/header.ejs") %>
+
+<div class="container py-5">
+  <h2>Edit Post</h2>
+
+  <form action="/edit/<%= post.id %>" method="POST">
+
+    <div class="mb-3">
+      <label class="form-label">Title</label>
+      <input 
+        type="text"
+        name="title"
+        value="<%= post.title %>"
+        class="form-control"
+        required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Content</label>
+      <textarea 
+        name="content"
+        class="form-control"
+        rows="5"
+        required><%= post.content %></textarea>
+    </div>
+
+    <button class="btn btn-primary">Update</button>
+    <a href="/" class="btn btn-secondary">Cancel</a>
+
+  </form>
+</div>
+
+<%- include("partials/footer.ejs") %>

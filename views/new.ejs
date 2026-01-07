@@ -1,0 +1,33 @@
+<%- include("partials/header.ejs") %>
+
+<div class="container py-5">
+  <h2>Create New Post</h2>
+
+  <form action="/new" method="POST">
+
+    <div class="mb-3">
+      <label class="form-label">Title</label>
+      <input 
+        type="text" 
+        class="form-control"
+        name="title"
+        required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Content</label>
+      <textarea 
+        class="form-control"
+        name="content"
+        rows="5"
+        required></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">
+      Publish
+    </button>
+
+  </form>
+</div>
+
+<%- include("partials/footer.ejs") %>
